@@ -106,7 +106,6 @@ class AthulTitus:
 
 <div align="center">
   <img height="190" alt="GitHub Stats" src="./profile-summary-card-output/tokyonight/3-stats.svg" />
-  <img height="190" alt="Top Languages" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" />
 </div>
 
 <div align="center">
@@ -118,7 +117,7 @@ class AthulTitus:
 ## 🔥 Streak Stats
 
 <div align="center">
-  <img alt="GitHub streak" src="https://streak-stats.demolab.com?user=Athul-Titus&theme=tokyonight-duo&hide_border=true&background=0D1117&ring=70A5FD&fire=BF91F3&currStreakLabel=70A5FD&sideLabels=38BDAE&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&stroke=0D1117&border_radius=10" />
+  <img alt="GitHub streak" src="https://streak-stats.demolab.com?user=Athul-Titus&theme=tokyonight-duo&hide_border=true&background=0D1117&ring=70A5FD&fire=BF91F3&currStreakLabel=70A5FD&sideLabels=38BDAE&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&stroke=0D1117&border_radius=10&mode=daily" />
 </div>
 
 ---
@@ -193,7 +192,8 @@ Consider using GitHub Actions (like 'lowlighter/metrics') for a self-hosted robu
 | [**⚽ KickStats — FIFA World Cup 2026 Predictor**](https://github.com/Athul-Titus/WorldCup_Predictor) [![Live](https://img.shields.io/badge/Live-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)](https://worldcup-predictor-athul.streamlit.app/) | Python · XGBoost · Streamlit · Pandas · Plotly · Transfermarkt | ML-powered match & lineup predictor trained on 100+ yrs of international football; 55% accuracy (vs 33% random baseline); tactical lineup simulator with WC 2026 squads; player scout with EA FC 25 ratings; K-Means player archetypes; deployed on Streamlit Cloud |
 | [**🤖 Cymonic — AI Talent Engine**](https://github.com/Athul-Titus/Talent-Search) [![Live](https://img.shields.io/badge/Live-000000?style=flat-square&logo=vercel&logoColor=white)](https://talent-search-eight.vercel.app/dashboard) | React · FastAPI · NVIDIA NIM · Llama 3 (8B & 70B) · Vercel · Render | Replaced keyword-ATS with semantic LLM scoring; multi-format resume ingestion (PDF/DOCX/Images) with OCR; real-time SSE streaming; anti-fraud credibility detector; deployed full-stack |
 | [**⚛️ BB84 QKD Simulator**](https://github.com/Athul-Titus/bb84_new) | TypeScript · Python · Qiskit · React · Flask · Cryptography | End-to-end quantum key distribution with Recursive BB84, rolling bias, Cascade error reconciliation; secure P2P messaging over LAN; smart abort classification |
-| [**🔧 FixMate — AI Appliance Repair Assistant**](https://github.com/Athul-Titus/Fixmate-Web) [![Live](https://img.shields.io/badge/Live-46E3B7?style=flat-square&logo=render&logoColor=black)](https://fixmate-app-1.onrender.com/) | React · Vite · Python · Flask · SQLite · Gemini AI · Render | RAG-powered repair chatbot with 8,200+ indexed appliance issues; brand/appliance/issue cascading dropdowns; Gemini 2.5 Flash AI solutions; full-stack monorepo deployed on Render |
+| [**🎯 PlacePilot — Personal Placement OS**](https://github.com/Athul-Titus/PlacePilot) [![Live](https://img.shields.io/badge/Live-000000?style=flat-square&logo=vercel&logoColor=white)](https://placepilot-ashen.vercel.app) | React · TypeScript · Tailwind CSS · Supabase · Vercel | Personal placement & job application OS for On-Campus and Off-Campus drives; 30-second quick add with smart duplicate detection; relational PostgreSQL & private document storage |
+| [**🚀 OnboardOS — Multi-Agent Onboarding**](https://github.com/Athul-Titus/Onboard) [![Live](https://img.shields.io/badge/Live-000000?style=flat-square&logo=vercel&logoColor=white)](https://onboard-two-khaki.vercel.app) | Python · Multi-Agent AI · Hybrid RAG · Vercel | Autonomous multi-agent employee onboarding & placement orchestrator; PII-redacted skill mapping with GitHub verification; hybrid RAG 30-day guides; human-in-the-loop approval gates |
 
 </div>
 
