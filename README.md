@@ -267,3 +267,5 @@ Consider using GitHub Actions (like 'lowlighter/metrics') for a self-hosted robu
 <div align="center">
   <img width="100%" src="footer.gif" alt="footer wave"/>
 </div>
+
+<!-- Profile README updated 2026-12-02 -->
