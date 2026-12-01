@@ -105,8 +105,12 @@ class AthulTitus:
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img height="190" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=Athul-Titus&theme=tokyonight&show_icons=true&hide_border=true&count_private=true" />
-  <img height="190" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Athul-Titus&theme=tokyonight&show_icons=true&hide_border=true&layout=compact" />
+  <img height="190" alt="GitHub Stats" src="./profile-summary-card-output/tokyonight/3-stats.svg" />
+  <img height="190" alt="Top Languages" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" />
+</div>
+
+<div align="center">
+  <img alt="Profile Details" src="./profile-summary-card-output/tokyonight/0-profile-details.svg" />
 </div>
 
 ---
